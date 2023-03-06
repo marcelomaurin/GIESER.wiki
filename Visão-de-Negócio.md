@@ -1,0 +1,6 @@
+
+O monitoramento de ambientes médicos hospitalares, auxilia na profilaxia no trato de doenças. Em especial o pessoal de ambientes médicos, devido ao contato continuo com aparelhos que emitem radiação, podem no decorrer de anos, desenvolver patologias especificas de tal exposição. O monitoramento dos ambientes, através da medição continua, auxilia aos gestores garantir que a exposição de seus colaboradores, estarão dentro de taxas seguras. Medindo acumuladamente, as taxas em locais e pessoas durante o ciclo de trabalho.
+
+Segundo artigo: [[Medeiros, Caroline,Dorow Patricia F;Brandão, Cristiane P;Ribeiro, Mariana R; Análise do conhecimento sobre radiações ionizantes e qualidade do equipamento de proteção individual em um hospital público]](https://doi.org/10.9771/cmbio.v14i2.11658) a prática médica do diagnóstico por imagem requer controle de qualidade e proteção radiológica para assegurar segurança dos trabalhadores e usuários ocupacionalmente expostos.
+
+Este projeto visa criar ferramental para monitorar tanto temperatura, humidade e níveis de radiação na faixa de 20mR/h ate 120 mR/h (200uSv/h - 1200uSv/h) de raios gama e 100mR/h até 1800 mR/h de raios Beta.
