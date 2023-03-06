@@ -1,0 +1,1 @@
+Neste tópico abordamos equipamentos equivalentes, ao projeto apresentado.
