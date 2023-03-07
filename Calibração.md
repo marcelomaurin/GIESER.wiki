@@ -9,3 +9,8 @@ Dose (em unidades de Gy ou rad) = número de pulsos registrados / fator de calib
 
 A dose é uma medida da quantidade de energia de radiação absorvida por uma determinada massa de tecido ou material, e pode ser expressa em unidades como Gray (Gy) ou rad. O fator de calibração é geralmente fornecido pelo fabricante do contador ou pode ser determinado durante o processo de calibração usando uma fonte de radiação conhecida e controlada.
 
+## Processo de Validação
+No processo de validação, o leitor foi aferido, através de leitura, e comparação utilizando instrumentação equivalente e já calibrada.
+
+
+
