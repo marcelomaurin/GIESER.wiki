@@ -15,9 +15,10 @@ Através do uso de um isótopo de comparação, foi feito a leitura no equipamen
 
 Com base nos valores obtidos, foi feito o ajuste, onde foi levado em consideração o numero de pulsos (P), e o valor em uSv/h. (S)
 
-Realizando Ajuste = S/P
+Realizando CONV_FACTOR = S/P
 
-Chegando ao valor de 0.
+Chegando ao valor de CONV_FACTOR 0.0793
+
 
 
 
