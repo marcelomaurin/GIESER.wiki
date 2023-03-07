@@ -11,6 +11,13 @@ A dose é uma medida da quantidade de energia de radiação absorvida por uma de
 
 ## Processo de Validação
 No processo de validação, o leitor foi aferido, através de leitura, e comparação utilizando instrumentação equivalente e já calibrada.
+Através do uso de um isótopo de comparação, foi feito a leitura no equipamento referência, em seguida no nosso leitor.
+
+Com base nos valores obtidos, foi feito o ajuste, onde foi levado em consideração o numero de pulsos (P), e o valor em uSv/h. (S)
+
+Realizando Ajuste = S/P
+
+Chegando ao valor de 0.
 
 
 
