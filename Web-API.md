@@ -9,12 +9,12 @@ ip          - IP a ser pesquisado
 
 
 ## Saída:
-id - Chave do Registro
-id_leitor - ID do Leitor
-nome - Nome do Leitor
-ip - IP do Leitor
-lastdt - Data atual
-usvh - Valor da radiacao medida
-temp - Temperatura medida
-hum - Humidade medida
-status - Status medido
+* id - Chave do Registro
+* id_leitor - ID do Leitor
+* nome - Nome do Leitor
+* ip - IP do Leitor
+* lastdt - Data atual
+* usvh - Valor da radiacao medida
+* temp - Temperatura medida
+* hum - Humidade medida
+* status - Status medido
