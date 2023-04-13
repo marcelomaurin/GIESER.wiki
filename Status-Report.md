@@ -6,3 +6,6 @@
 * 26/03/2023 - Montagem da caixa plástica para areia monozidica.</br></br>
 * 28/03/2023 - Finalização do firmware do segundo equipamento.</br></br>
 * 29/03/2023 - Inicio do desenvolvimento do plugin do wordpress, com várias correções</br></br>
+* 07/04/2023 - Finalização do Plugin no wordpress.
+* 12/04/2023 - Configuração do site http://maurinsoft.com.br para teste do serviço.
+* 13/04/2023 - Novo teste na USP, validação final dos protótipos.<br/>
