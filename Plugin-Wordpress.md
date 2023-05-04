@@ -21,7 +21,7 @@ Permite visualizar as entradas de registro, processados pelo WS.
 Foi utilizado um plugin complementar, My SQL Charts.
 https://br.wordpress.org/plugins/sql-chart-builder/
 
-Ao criar um chart, a função geiser_analise_page
+Ao criar um chart, a função geiser_analise_page deve ser ajustado no index.php do plugin.
 
 
 
