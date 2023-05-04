@@ -11,4 +11,5 @@
 * 13/04/2023 - Novo teste na USP, validação final dos protótipos.<br/>
 * 20/03/2023 - Montagem e desenvolvimento das documentações.<br/>
 * 29/03/2023 - Reunião de alinhamento de equipe.<br/>
+* 04/03/2023 - Ajustes na documentação GIT Wiki. <br/>
 
