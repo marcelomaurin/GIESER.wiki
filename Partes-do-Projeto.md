@@ -4,14 +4,30 @@ Abordaremos a visão das partes do projeto, apresentando o que cada parte faz
 # Leitor Desktop
 Leitor permite conectar diretamente o equipamento a um PC, realizando o monitoramento do ambiente, passando as informações coletadas para o serviço na nuvem (Plugin Wordpress)
 
+## Lista de componentes
+* Arduino nano
+* DHT 22
+* Display 16x2
+* Leitor Geiser mythtiger/CN V1.1
+
+## PinOUT
+
+
 ## Status do Projeto
 O Status deste projeto é de concluído, podendo ser baixado e instalado em qualquer PC/Windows.
 
 ## Requerimento
 Windows 7 ou superior, 4Gb de Ram e HD com no minimo 10 Gb livres.
 
-# Leitor Wifi
-Leitor autônomo conecta-se diretamente no wifi da instituição, passando os dados lidos através para o software de Gestão.
+# Leitor Ethernet
+Leitor autônomo conecta-se diretamente via ethernet da instituição, passando os dados lidos através para o software de Gestão.
+
+## Lista de componentes
+* Arduino UNO
+* Display 16x2
+* Ethernet Shield
+* Leitor Geiser mythtiger/CN V1.1
+
 
 ## Status do Projeto
 O Status deste projeto é de concluído.
