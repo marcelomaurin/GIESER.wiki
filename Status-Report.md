@@ -9,3 +9,6 @@
 * 07/04/2023 - Finalização do Plugin no wordpress.
 * 12/04/2023 - Configuração do site http://maurinsoft.com.br para teste do serviço.
 * 13/04/2023 - Novo teste na USP, validação final dos protótipos.<br/>
+* 20/03/2023 - Montagem e desenvolvimento das documentações.<br/>
+* 29/03/2023 - Reunião de alinhamento de equipe.<br/>
+
