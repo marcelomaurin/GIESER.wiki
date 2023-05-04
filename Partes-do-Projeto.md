@@ -7,11 +7,13 @@ Leitor permite conectar diretamente o equipamento a um PC, realizando o monitora
 ## Lista de componentes
 * Arduino nano
 * DHT 22
-* Display 16x2
+* Display 16x2 I2C
 * Leitor Geiser mythtiger/CN V1.1
 
 ## PinOUT
-
+DHT22  4
+GEIGER_COUNTER_PIN  3
+LCD I2C pinos
 
 ## Status do Projeto
 O Status deste projeto é de concluído, podendo ser baixado e instalado em qualquer PC/Windows.
@@ -27,6 +29,11 @@ Leitor autônomo conecta-se diretamente via ethernet da instituição, passando 
 * Display 16x2
 * Ethernet Shield
 * Leitor Geiser mythtiger/CN V1.1
+
+## PinOUT
+GEIGER_COUNTER_PIN  3
+LCD I2C pinos
+Ethernet Fixado em Shield
 
 
 ## Status do Projeto
