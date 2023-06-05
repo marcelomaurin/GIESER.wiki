@@ -11,9 +11,9 @@ Leitor permite conectar diretamente o equipamento a um PC, realizando o monitora
 * Leitor Geiser mythtiger/CN V1.1
 
 ## PinOUT
-DHT22  4
-GEIGER_COUNTER_PIN  3
-LCD I2C pinos
+* DHT22  4
+* GEIGER_COUNTER_PIN  3
+* LCD I2C pinos
 
 ## Status do Projeto
 O Status deste projeto é de concluído, podendo ser baixado e instalado em qualquer PC/Windows.
