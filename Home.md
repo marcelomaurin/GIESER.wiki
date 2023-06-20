@@ -14,4 +14,7 @@ Software
 1) Gestor desktop (Concluído)
 2) Plugin de Site Wordpress (Concluído)
 
+No dia 17/06/2023 foi apresentada a versão final do projeto.
+Tendo sido apresentada para uma banca da FATEC-RP.
+
 
