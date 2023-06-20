@@ -12,4 +12,6 @@
 * 20/03/2023 - Montagem e desenvolvimento das documentações.<br/>
 * 29/03/2023 - Reunião de alinhamento de equipe.<br/>
 * 04/03/2023 - Ajustes na documentação GIT Wiki. <br/>
+* 12/03/2023 - Validações do projeto
+* 17/06/2023 - Apresentação para banca de projeto
 
